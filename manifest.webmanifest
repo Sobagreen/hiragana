@@ -1,0 +1,1 @@
+{"name":"ПРОЛЁТ — Pinball Roguelike","short_name":"ПРОЛЁТ","description":"Пинбол-рогалик: отбивай шар, собирай реликвии, спускайся глубже.","lang":"ru","start_url":"./","scope":"./","display":"standalone","orientation":"portrait","background_color":"#080b18","theme_color":"#090d20","icons":[{"src":"assets/icon.svg","sizes":"any","type":"image/svg+xml","purpose":"any maskable"}]}
